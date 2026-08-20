@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Atividade2</string>
+    <string name="rboAdulto">Adulto</string>
+    <string name="rboInfantil">Infantil</string>
+    <string name="txtViewPeso">Peso</string>
+    <string name="txtViewAltura">Altura</string>
+</resources>
