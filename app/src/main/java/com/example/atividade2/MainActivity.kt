@@ -26,7 +26,7 @@ class MainActivity : AppCompatActivity() {
         val altura = binding.editAltura.text.toString().toFloatOrNull()
 
         if (peso != null && altura != null && altura > 0 && peso > 0){
-            val imc = peso/(altura).pow(2)
+            val imc = peso/(altura/100).pow(2)
 
             val imcResultado = String.format("%.2f",imc)
 

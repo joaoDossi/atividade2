@@ -3,4 +3,5 @@
     <string name="txtViewPeso">Peso</string>
     <string name="txtViewAltura">Altura</string>
     <string name="txtViewResultado">RESULTADO</string>
+    <string name="txtNome">João Pedro Miranda Dossi</string>
 </resources>
